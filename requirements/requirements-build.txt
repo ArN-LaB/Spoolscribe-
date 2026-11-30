@@ -4,11 +4,11 @@ altgraph==0.17.5
     # via
     #   macholib
     #   pyinstaller
-certifi==2026.10.23
+certifi==2026.11.20
     # via -r requirements/requirements.txt
 macholib==1.16.4 ; sys_platform == 'darwin'
     # via pyinstaller
-packaging==26.3
+packaging==26.4
     # via
     #   pyinstaller
     #   pyinstaller-hooks-contrib
@@ -20,7 +20,7 @@ pillow==13.0.0 ; python_full_version >= '3.11'
     # via -r requirements/requirements.txt
 pyinstaller==6.22.3
     # via -r requirements/requirements.txt
-pyinstaller-hooks-contrib==2026.9
+pyinstaller-hooks-contrib==2026.10
     # via pyinstaller
 pyside6==6.11.3
     # via -r requirements/requirements.txt
